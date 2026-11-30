@@ -4,6 +4,9 @@
 [Screencast from 11-23-2026 115017 AM.webm](https://github.com/user-attachments/assets/c2914484-9f34-48a9-809e-3a85b1831d72)
 
 # ASTRON – PX4 ve MAVSDK ile Sabit Kanatlı İHA Otonom Görev Simülasyonu
+> **ROS 2 Teknik Görevi (uXRCE-DDS, MAVSDK'siz):**Bu haftaki ROS 2 görevinin tüm çıktıları (node'lar, mimari diyagram, kurulum dokümantasyonu, MAVSDK-ROS 2 raporu ve simülasyon videosu) [`ilk_paket/`](ilk_paket/) klasöründedir. Başlamak için [ilk_paket/README.md](ilk_paket/README.md) dosyasına bakın.
+>
+> Bu README'nin geri kalanı, önceki hafta MAVSDK ile yapılan ilk görevi anlatmaktadır.
 ## 1. Proje Hakkında
 
 Bu proje, ASTRON Teknik Eğitim Programı kapsamında gerçekleştirilen İHA Yazılım ve Aviyonik Sistemler çalışmasının uygulama bölümüdür.
