@@ -67,13 +67,19 @@ Terminal 3 - Topic kontrolü ve telemetri:
     source ~/ros2_ws/install/setup.bash
     ros2 topic list | grep fmu
     ros2 run ilk_paket ilk_dinleyici
+    
+Topic listesi ve örnek telemetri çıktısı:
+
+![Topic listesi](topic_list.png)
+
+![Topic içeriği](topic_echo.png)
 
 Terminal 4 - ARM + kalkış:
 
     source ~/ros2_ws/install/setup.bash
     ros2 run ilk_paket arm_gonderici
 
-Terminal 4 - Kalkış noktasına dönüş (uçak havadayken):
+Terminal 5 - Kalkış noktasına dönüş (uçak havadayken):
 
     ros2 run ilk_paket rtl_gonderici
 ## ROS 2 Kurulumu
