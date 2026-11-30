@@ -14,7 +14,7 @@ setup(
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='nisa',
-    maintainer_email='nisa@todo.todo',
+    maintainer_email='nisaceleep@gmail.com',
     description='PX4 sabit kanat kontrolu: ROS 2 ve uXRCE-DDS ile telemetri ve ucus komutlari',
     license='Apache-2.0',
     extras_require={
