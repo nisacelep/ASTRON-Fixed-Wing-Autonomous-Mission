@@ -117,3 +117,10 @@ Apache-2.0
 
 ## Simülasyon videosu
 https://youtu.be/Hkh60zyHzSw
+Videodaki önemli anlar:
+
+- 0:00 - PX4 SITL, Gazebo ve Micro XRCE-DDS Agent çalışır durumda
+- 1:15 - ilk_dinleyici node'u ile telemetri okuma (arming, nav_state, irtifa, hız)
+- 2:27 - arm_gonderici: ARM komutu
+- 2:30 - arm_gonderici: TAKEOFF komutu, uçak havalanıyor
+- 3:22 - rtl_gonderici: RTL komutu, uçak kalkış noktasına dönüyor
