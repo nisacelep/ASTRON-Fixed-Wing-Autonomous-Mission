@@ -76,7 +76,28 @@ Terminal 4 - ARM + kalkış:
 Terminal 4 - Kalkış noktasına dönüş (uçak havadayken):
 
     ros2 run ilk_paket rtl_gonderici
+## ROS 2 Kurulumu
 
+Bu proje Ubuntu 22.04 ve ROS 2 Humble üzerinde geliştirilmiştir.
+
+1. ROS 2 Humble kurulumu (resmi rehber: https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html):
+
+    sudo apt update && sudo apt install -y software-properties-common curl
+    sudo add-apt-repository universe
+    sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -o /usr/share/keyrings/ros-archive-keyring.gpg
+    echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu $(. /etc/os-release && echo $UBUNTU_CODENAME) main" | sudo tee /etc/apt/sources.list.d/ros2.list > /dev/null
+    sudo apt update
+    sudo apt install -y ros-humble-desktop ros-dev-tools
+
+2. Ortamı her terminalde yüklemek için:
+
+    echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
+    source ~/.bashrc
+
+3. Kurulumu doğrulama:
+
+    ros2 --help
+    echo $ROS_DISTRO    # humble yazmalı
 Uçak kalkış noktasına döner ve çevresinde daire çizerek alçalır.
 
 ## Sınırlamalar
