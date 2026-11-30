@@ -20,6 +20,10 @@ mimari_diyagrami.drawio dosyasına bakın.
 
 Gazebo (rc_cessna) <-> PX4 SITL <-> uXRCE-DDS Client --UDP 8888--> Micro XRCE-DDS Agent <-> ROS 2 node'ları
 
+## Teknik rapor
+
+MAVSDK ve ROS 2 (uXRCE-DDS) farkını açıklayan rapor: [MAVSDK_vs_ROS2_rapor.docx](MAVSDK_vs_ROS2_rapor.docx)
+
 ## Gereksinimler
 
 - Ubuntu + ROS 2 (sürüm: echo $ROS_DISTRO ile kontrol edin)
